@@ -1,0 +1,32 @@
+
+> image-style-ai@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.18
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.6:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 3s
+ ✓ Compiled /middleware in 375ms (222 modules)
+ ○ Compiling /api/generate ...
+ ✓ Compiled /api/generate in 1589ms (811 modules)
+[Generate API] environment validation success
+[Cloudinary] upload start { folder: 'image-style-ai/originals', bytes: 68 }
+[Cloudinary] upload failure {
+  message: 'Invalid cloud_name image',
+  status: undefined,
+  code: undefined,
+  type: undefined,
+  responseBody: undefined
+}
+[Generate API] generation request failed {
+  message: 'Invalid cloud_name image',
+  status: undefined,
+  code: undefined,
+  type: undefined,
+  responseBody: undefined
+}
+ POST /api/generate 500 in 14259ms
+ ✓ Compiled in 278ms (616 modules)
